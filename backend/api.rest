@@ -1,0 +1,88 @@
+
+
+### Create Product
+POST http://localhost:4000/products
+Content-Type: application/json
+
+{
+    "name": "كاميرا رقمية احترافية",
+    "price": 6300,
+    "originalPrice": 6900,
+    "image": [
+      "https://images.unsplash.com/photo-1519183071298-a2962be96c85?w=800&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1473187983305-f615310e7daa?w=800&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1500336624523-d727130c3328?w=800&h=800&fit=crop"
+    ],
+    "description": "كاميرا احترافية بدقة 24MP وعدسة قابلة للتبديل",
+    "fullDescription": "كاميرا رقمية احترافية تتيح لك التقاط صور وفيديوهات عالية الجودة. تتميز بمستشعر 24MP مع إمكانية تصوير 4K وعدسات قابلة للتبديل. تصميم مدمج وخفيف مع اتصال Wi-Fi.",
+    "badge": "تخفيض",
+    "discount": 8,
+    "features": [
+      "مستشعر 24MP",
+      "تصوير فيديو 4K",
+      "عدسة قابلة للتبديل",
+      "اتصال Wi-Fi",
+      "شاشة قابلة للدوران",
+      "بطارية تدوم طويلاً"
+    ],
+    "specifications": {
+      "المستشعر": "CMOS 24MP",
+      "الدقة": "6000 × 4000 بكسل",
+      "الفيديو": "4K 30fps",
+      "الشاشة": "3 بوصة قابلة للدوران",
+      "الوزن": "450 جرام",
+      "التخزين": "SD/SDHC"
+    }
+}
+
+### Delete Product
+DELETE http://localhost:4000/products/68d555a8db82f2065c22d2d6
+Content-Type: application/json
+
+### Get Products
+GET http://localhost:4000/products
+
+
+### Create Order
+POST http://localhost:4000/orders
+Content-Type: application/json
+
+{
+    "product_id": "68d555a8db82f2065c22d2d6",
+    "full_name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+971 50 123 4567",
+    "address": "hay mohamed 10",
+    "city": "Casablanca"
+}
+
+### Get Orders
+GET http://localhost:4000/orders
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Test Secure Route
+GET http://localhost:4000/orders/test-secure
+Code: 123456
+
+
+
+### Login
+POST http://localhost:4000/auth/login
+Content-Type: application/json
+
+Mouad: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEiLCJ1c2VybmFtZSI6Im1vdWFkIiwiaWF0IjoxNzU4ODg2NDMyfQ.MrCrKniHWpttkXX5l1NzxgYpBqIedoWwVIXRbIy13zk
+
+Ibrahim: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjIiLCJ1c2VybmFtZSI6ImlicmFoaW0iLCJpYXQiOjE3NTg4ODcwNTd9.oygl5kHB72ttQek8V_FZ6zyEFsC_RrTqbT1iAetMfVI
